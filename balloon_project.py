@@ -156,9 +156,9 @@ def create_input(label, default):
     return entry
 
 
-density_entry = create_input("Air Density (kg/m³)", "1.225")
-volume_entry = create_input("Balloon Volume (m³)", "1")
-gravity_entry = create_input("Gravity (m/s²)", "9.81")
+density_entry = create_input("Air Density (kg/mÂ³)", "1.225")
+volume_entry = create_input("Balloon Volume (mÂ³)", "1")
+gravity_entry = create_input("Gravity (m/sÂ²)", "9.81")
 
 
 # Calculate button
