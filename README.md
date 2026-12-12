@@ -41,7 +41,4 @@ Where:
 3. Open the project folder.
 4. Run the Python file.
 
-
-Future Software Engineer
-
 **Never Give Up! 💜**
